@@ -1,5 +1,5 @@
 # 💫 About Me:
-Im currently learning and looking for opportunity to learn more and enhance my skills
+Computer Science(AI & ML) student passionte about software engineering and machine learning. Actively learning, building projects, and seeking opportunities to enhance technical and practical skills
 
 
 ## 🌐 Socials:
